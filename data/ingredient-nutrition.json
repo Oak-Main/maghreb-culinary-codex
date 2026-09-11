@@ -1,77 +1,12 @@
 {
  "bundle": "maghreb-culinary-codex-ingredient-nutrition",
  "source": "USDA FoodData Central via TrueAPI portfolio dictionary",
- "fetchedAt": "2026-09-11T13:00:32.748Z",
+ "fetchedAt": "2026-09-11T17:23:19.789Z",
  "counts": {
   "catalog": 43,
-  "resolved": 32
+  "resolved": 23
  },
  "entries": {
-  "couscous": {
-   "display": "couscous",
-   "resolved": true,
-   "fdcId": 2388834,
-   "name": "COUSCOUS",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 13.3,
-    "fat_g": 0,
-    "carbs_g": 77.8,
-    "kcal": 378,
-    "sugar_g": 2.22,
-    "fiber_g": 4.4,
-    "calcium_mg": 33,
-    "iron_mg": 2.22,
-    "potassium_mg": 189,
-    "sodium_mg": 0
-   }
-  },
-  "semolina": {
-   "display": "semolina",
-   "resolved": false,
-   "fdcId": null,
-   "name": null,
-   "dataType": null,
-   "per100g": {}
-  },
-  "chickpeas": {
-   "display": "chickpeas",
-   "resolved": true,
-   "fdcId": 2068232,
-   "name": "CHICKPEAS",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 8,
-    "fat_g": 1.6,
-    "carbs_g": 20.8,
-    "kcal": 128,
-    "sugar_g": 0.8,
-    "fiber_g": 4,
-    "calcium_mg": 64,
-    "iron_mg": 1.15,
-    "potassium_mg": 248,
-    "sodium_mg": 232
-   }
-  },
-  "lentils": {
-   "display": "lentils",
-   "resolved": true,
-   "fdcId": 2056216,
-   "name": "LENTILS",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 24,
-    "fat_g": 1,
-    "carbs_g": 64,
-    "kcal": 360,
-    "sugar_g": 2,
-    "fiber_g": 10,
-    "calcium_mg": 36,
-    "iron_mg": 6,
-    "potassium_mg": 678,
-    "sodium_mg": 0
-   }
-  },
   "lamb": {
    "display": "lamb",
    "resolved": true,
@@ -126,34 +61,6 @@
     "sodium_mg": 212
    }
   },
-  "harissa paste": {
-   "display": "harissa paste",
-   "resolved": true,
-   "fdcId": 2546030,
-   "name": "HARISSA PASTE, HARISSA",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 0,
-    "carbs_g": 16.7,
-    "kcal": 83,
-    "sodium_mg": 583
-   }
-  },
-  "ras el hanout": {
-   "display": "ras el hanout",
-   "resolved": true,
-   "fdcId": 2620166,
-   "name": "SPECIALTY, MOROCCAN RAS EL HANOUT SPICE BLEND, MOROCCAN RAS EL HANOUT",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 0,
-    "carbs_g": 0,
-    "kcal": 0,
-    "sodium_mg": 9380
-   }
-  },
   "cumin": {
    "display": "cumin",
    "resolved": true,
@@ -172,14 +79,6 @@
     "potassium_mg": 1790,
     "sugar_g": 2.25
    }
-  },
-  "coriander seed": {
-   "display": "coriander seed",
-   "resolved": false,
-   "fdcId": null,
-   "name": null,
-   "dataType": null,
-   "per100g": {}
   },
   "caraway": {
    "display": "caraway",
@@ -259,38 +158,23 @@
     "sodium_mg": 0
    }
   },
-  "dates": {
-   "display": "dates",
-   "resolved": false,
-   "fdcId": null,
-   "name": null,
-   "dataType": null,
-   "per100g": {}
-  },
-  "figs": {
-   "display": "figs",
-   "resolved": false,
-   "fdcId": null,
-   "name": null,
-   "dataType": null,
-   "per100g": {}
-  },
-  "almonds": {
-   "display": "Almonds",
+  "almond": {
+   "display": "Almond",
    "resolved": true,
-   "fdcId": 2433310,
-   "name": "ALMONDS",
-   "dataType": "Branded",
+   "fdcId": 2707533,
+   "name": "Almond butter",
+   "dataType": "Survey (FNDDS)",
    "per100g": {
-    "protein_g": 20,
-    "fat_g": 50,
-    "carbs_g": 20,
-    "kcal": 603,
-    "sugar_g": 3.33,
-    "fiber_g": 13.3,
-    "calcium_mg": 367,
-    "iron_mg": 4.2,
-    "sodium_mg": 0
+    "protein_g": 20.67,
+    "fat_g": 52.72,
+    "carbs_g": 21.11,
+    "kcal": 641,
+    "sugar_g": 4.4,
+    "fiber_g": 9.6,
+    "calcium_mg": 263,
+    "iron_mg": 4.08,
+    "potassium_mg": 741,
+    "sodium_mg": 232
    }
   },
   "olive oil": {
@@ -312,34 +196,8 @@
     "sodium_mg": 2
    }
   },
-  "olives": {
-   "display": "olives",
-   "resolved": false,
-   "fdcId": null,
-   "name": null,
-   "dataType": null,
-   "per100g": {}
-  },
-  "preserved lemon": {
-   "display": "preserved lemon",
-   "resolved": true,
-   "fdcId": 2076581,
-   "name": "PRESERVED LEMON",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 6.67,
-    "carbs_g": 13.3,
-    "kcal": 100,
-    "sugar_g": 0,
-    "fiber_g": 6.7,
-    "calcium_mg": 0,
-    "iron_mg": 0,
-    "sodium_mg": 1070
-   }
-  },
-  "saffron": {
-   "display": "saffron",
+  "olive": {
+   "display": "olive",
    "resolved": false,
    "fdcId": null,
    "name": null,
@@ -358,21 +216,6 @@
     "carbs_g": 105,
     "kcal": 526,
     "sugar_g": 105,
-    "sodium_mg": 0
-   }
-  },
-  "parsley": {
-   "display": "Parsley",
-   "resolved": true,
-   "fdcId": 2670943,
-   "name": "PARSLEY",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 0,
-    "carbs_g": 0,
-    "kcal": 0,
-    "sugar_g": 0,
     "sodium_mg": 0
    }
   },
@@ -430,25 +273,6 @@
    "name": "TOMATO",
    "dataType": "Branded",
    "per100g": {}
-  },
-  "tomato paste": {
-   "display": "tomato paste",
-   "resolved": true,
-   "fdcId": 2433254,
-   "name": "TOMATO PASTE",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 3.03,
-    "fat_g": 0,
-    "carbs_g": 18.2,
-    "kcal": 91,
-    "sugar_g": 12.1,
-    "fiber_g": 6.1,
-    "calcium_mg": 0,
-    "iron_mg": 0,
-    "potassium_mg": 818,
-    "sodium_mg": 45
-   }
   },
   "eggplant": {
    "display": "eggplant",
@@ -525,32 +349,6 @@
     "sodium_mg": 4
    }
   },
-  "broad beans": {
-   "display": "broad beans",
-   "resolved": false,
-   "fdcId": null,
-   "name": null,
-   "dataType": null,
-   "per100g": {}
-  },
-  "orange blossom water": {
-   "display": "orange blossom water",
-   "resolved": true,
-   "fdcId": 1913495,
-   "name": "ALWADI, ORANGE BLOSSOM WATER, ORANGE BLOSSOM, ORANGE BLOSSOM",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 0,
-    "carbs_g": 0,
-    "kcal": 0,
-    "sugar_g": 0,
-    "fiber_g": 0,
-    "calcium_mg": 0,
-    "iron_mg": 0,
-    "sodium_mg": 0
-   }
-  },
   "honey": {
    "display": "honey",
    "resolved": true,
@@ -568,25 +366,6 @@
     "calcium_mg": 6,
     "potassium_mg": 52,
     "sugar_g": 82.1
-   }
-  },
-  "sesame seeds": {
-   "display": "Sesame seeds",
-   "resolved": true,
-   "fdcId": 2707586,
-   "name": "Sesame seeds",
-   "dataType": "Survey (FNDDS)",
-   "per100g": {
-    "protein_g": 20.45,
-    "fat_g": 61.21,
-    "carbs_g": 11.73,
-    "kcal": 631,
-    "sugar_g": 0.48,
-    "fiber_g": 11.6,
-    "calcium_mg": 60,
-    "iron_mg": 6.36,
-    "potassium_mg": 370,
-    "sodium_mg": 47
    }
   },
   "barley flour": {
@@ -610,19 +389,22 @@
   },
   "freekeh": {
    "display": "freekeh",
-   "resolved": false,
-   "fdcId": null,
-   "name": null,
-   "dataType": null,
-   "per100g": {}
-  },
-  "salted butter": {
-   "display": "salted butter",
-   "resolved": false,
-   "fdcId": null,
-   "name": null,
-   "dataType": null,
-   "per100g": {}
+   "resolved": true,
+   "fdcId": 2476063,
+   "name": "FREEKEH ORGANIC AND FAIR, FREEKEH",
+   "dataType": "Branded",
+   "per100g": {
+    "protein_g": 12.5,
+    "fat_g": 4.5,
+    "carbs_g": 60,
+    "kcal": 352,
+    "sugar_g": 1.5,
+    "fiber_g": 11.2,
+    "calcium_mg": 50,
+    "iron_mg": 1.8,
+    "potassium_mg": 500,
+    "sodium_mg": 0
+   }
   }
  }
 }
