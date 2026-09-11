@@ -1,10 +1,10 @@
 {
  "bundle": "maghreb-culinary-codex-ingredient-nutrition",
  "source": "USDA FoodData Central via TrueAPI portfolio dictionary",
- "fetchedAt": "2026-09-11T17:23:19.789Z",
+ "fetchedAt": "2026-09-11T20:06:54.469Z",
  "counts": {
   "catalog": 43,
-  "resolved": 23
+  "resolved": 24
  },
  "entries": {
   "lamb": {
@@ -198,11 +198,22 @@
   },
   "olive": {
    "display": "olive",
-   "resolved": false,
-   "fdcId": null,
-   "name": null,
-   "dataType": null,
-   "per100g": {}
+   "resolved": true,
+   "fdcId": 2710092,
+   "name": "Olive tapenade",
+   "dataType": "Survey (FNDDS)",
+   "per100g": {
+    "protein_g": 0.73,
+    "fat_g": 30.05,
+    "carbs_g": 4.17,
+    "kcal": 282,
+    "sugar_g": 0.16,
+    "fiber_g": 1.8,
+    "calcium_mg": 60,
+    "iron_mg": 3.4,
+    "potassium_mg": 17,
+    "sodium_mg": 835
+   }
   },
   "mint": {
    "display": "mint",
