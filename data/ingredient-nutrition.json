@@ -4,178 +4,188 @@
  "fetchedAt": "2026-09-11T20:06:54.469Z",
  "counts": {
   "catalog": 43,
-  "resolved": 24
+  "resolved": 2
  },
  "entries": {
+  "couscous": {
+   "display": "couscous",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "semolina": {
+   "display": "semolina",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "chickpeas": {
+   "display": "chickpeas",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "lentils": {
+   "display": "lentils",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
   "lamb": {
    "display": "lamb",
-   "resolved": true,
-   "fdcId": 2628046,
-   "name": "LAMB",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 17,
-    "fat_g": 20.5,
-    "carbs_g": 0,
-    "kcal": 259,
-    "sugar_g": 0,
-    "fiber_g": 0,
-    "calcium_mg": 0,
-    "iron_mg": 1.45,
-    "sodium_mg": 76
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "chicken": {
    "display": "chicken",
-   "resolved": true,
-   "fdcId": 2038064,
-   "name": "CHICKEN",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 21.4,
-    "fat_g": 1.79,
-    "carbs_g": 0,
-    "kcal": 107,
-    "sugar_g": 0,
-    "fiber_g": 0,
-    "calcium_mg": 0,
-    "iron_mg": 0,
-    "sodium_mg": 179
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "beef": {
    "display": "beef",
-   "resolved": true,
-   "fdcId": 2056092,
-   "name": "BEEF",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 20,
-    "fat_g": 5.88,
-    "carbs_g": 0,
-    "kcal": 129,
-    "sugar_g": 0,
-    "fiber_g": 0,
-    "calcium_mg": 0,
-    "iron_mg": 4.24,
-    "sodium_mg": 212
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "harissa paste": {
+   "display": "harissa paste",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "ras el hanout": {
+   "display": "ras el hanout",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "cumin": {
    "display": "cumin",
-   "resolved": true,
-   "fdcId": 170923,
-   "name": "Spices, cumin seed",
-   "dataType": "SR Legacy",
-   "per100g": {
-    "protein_g": 17.8,
-    "fiber_g": 10.5,
-    "iron_mg": 66.4,
-    "sodium_mg": 168,
-    "fat_g": 22.3,
-    "carbs_g": 44.2,
-    "kcal": 375,
-    "calcium_mg": 931,
-    "potassium_mg": 1790,
-    "sugar_g": 2.25
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "coriander seed": {
+   "display": "coriander seed",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "caraway": {
    "display": "caraway",
-   "resolved": true,
-   "fdcId": 2670757,
-   "name": "CARAWAY",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 0,
-    "carbs_g": 0,
-    "kcal": 0,
-    "sugar_g": 0,
-    "sodium_mg": 0
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "cinnamon": {
    "display": "cinnamon",
-   "resolved": true,
-   "fdcId": 2670917,
-   "name": "CINNAMON",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 0,
-    "carbs_g": 0,
-    "kcal": 0,
-    "sugar_g": 0,
-    "fiber_g": 0,
-    "calcium_mg": 0,
-    "iron_mg": 0,
-    "potassium_mg": 0,
-    "sodium_mg": 0
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "ginger": {
    "display": "ginger",
-   "resolved": true,
-   "fdcId": 2127806,
-   "name": "GINGER",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 0,
-    "carbs_g": 0,
-    "kcal": 0,
-    "sugar_g": 0,
-    "sodium_mg": 0
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "turmeric": {
    "display": "turmeric",
-   "resolved": true,
-   "fdcId": 2314174,
-   "name": "TURMERIC",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 0,
-    "carbs_g": 125,
-    "kcal": 0,
-    "sugar_g": 0,
-    "sodium_mg": 0
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "paprika": {
    "display": "paprika",
-   "resolved": true,
-   "fdcId": 2052502,
-   "name": "PAPRIKA",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 0,
-    "carbs_g": 0,
-    "kcal": 0,
-    "sodium_mg": 0
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
-  "almond": {
-   "display": "Almond",
-   "resolved": true,
-   "fdcId": 2707533,
-   "name": "Almond butter",
-   "dataType": "Survey (FNDDS)",
-   "per100g": {
-    "protein_g": 20.67,
-    "fat_g": 52.72,
-    "carbs_g": 21.11,
-    "kcal": 641,
-    "sugar_g": 4.4,
-    "fiber_g": 9.6,
-    "calcium_mg": 263,
-    "iron_mg": 4.08,
-    "potassium_mg": 741,
-    "sodium_mg": 232
-   }
+  "dried apricot": {
+   "display": "dried apricot",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "dates": {
+   "display": "dates",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "figs": {
+   "display": "figs",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "almonds": {
+   "display": "almonds",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "olive oil": {
    "display": "olive oil",
@@ -196,169 +206,149 @@
     "sodium_mg": 2
    }
   },
-  "olive": {
-   "display": "olive",
-   "resolved": true,
-   "fdcId": 2710092,
-   "name": "Olive tapenade",
-   "dataType": "Survey (FNDDS)",
-   "per100g": {
-    "protein_g": 0.73,
-    "fat_g": 30.05,
-    "carbs_g": 4.17,
-    "kcal": 282,
-    "sugar_g": 0.16,
-    "fiber_g": 1.8,
-    "calcium_mg": 60,
-    "iron_mg": 3.4,
-    "potassium_mg": 17,
-    "sodium_mg": 835
-   }
+  "olives": {
+   "display": "olives",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "preserved lemon": {
+   "display": "preserved lemon",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "saffron": {
+   "display": "saffron",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "mint": {
    "display": "mint",
-   "resolved": true,
-   "fdcId": 2157220,
-   "name": "MINT",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 0,
-    "carbs_g": 105,
-    "kcal": 526,
-    "sugar_g": 105,
-    "sodium_mg": 0
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "parsley": {
+   "display": "parsley",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "cilantro": {
    "display": "cilantro",
-   "resolved": true,
-   "fdcId": 399147,
-   "name": "CILANTRO",
-   "dataType": "Branded",
-   "per100g": {
-    "fat_g": 0,
-    "carbs_g": 0,
-    "sodium_mg": 0,
-    "protein_g": 0,
-    "kcal": 0
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "onion": {
    "display": "onion",
-   "resolved": true,
-   "fdcId": 2438059,
-   "name": "ONION",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 10.9,
-    "fat_g": 0.78,
-    "carbs_g": 59.4,
-    "kcal": 289,
-    "sugar_g": 7.03,
-    "fiber_g": 2.3,
-    "calcium_mg": 16,
-    "iron_mg": 3.52,
-    "sodium_mg": 430
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "garlic": {
    "display": "garlic",
-   "resolved": true,
-   "fdcId": 1662203,
-   "name": "GARLIC",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0,
-    "fat_g": 0,
-    "carbs_g": 33.3,
-    "kcal": 167,
-    "calcium_mg": 667,
-    "sodium_mg": 0
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "tomato": {
-   "display": "Tomato",
-   "resolved": true,
-   "fdcId": 2293024,
-   "name": "TOMATO",
-   "dataType": "Branded",
-   "per100g": {}
+   "display": "tomato",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "tomato paste": {
+   "display": "tomato paste",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "eggplant": {
    "display": "eggplant",
-   "resolved": true,
-   "fdcId": 2710049,
-   "name": "Eggplant dip",
-   "dataType": "Survey (FNDDS)",
-   "per100g": {
-    "protein_g": 4.8,
-    "fat_g": 14.98,
-    "carbs_g": 8.15,
-    "kcal": 183,
-    "sugar_g": 2.81,
-    "fiber_g": 3.9,
-    "calcium_mg": 35,
-    "iron_mg": 1.69,
-    "potassium_mg": 264,
-    "sodium_mg": 209
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "zucchini": {
    "display": "zucchini",
-   "resolved": true,
-   "fdcId": 2428955,
-   "name": "ZUCCHINI",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 1.05,
-    "fat_g": 0,
-    "carbs_g": 4.21,
-    "kcal": 21,
-    "sugar_g": 3.16,
-    "fiber_g": 1.1,
-    "calcium_mg": 21,
-    "iron_mg": 0.44,
-    "potassium_mg": 222,
-    "sodium_mg": 0
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "turnip": {
    "display": "turnip",
-   "resolved": true,
-   "fdcId": 170470,
-   "name": "Turnip greens and turnips, frozen, unprepared",
-   "dataType": "SR Legacy",
-   "per100g": {
-    "carbs_g": 3.39,
-    "fat_g": 0.19,
-    "kcal": 21,
-    "calcium_mg": 114,
-    "potassium_mg": 82,
-    "protein_g": 2.46,
-    "fiber_g": 2.4,
-    "iron_mg": 1.63,
-    "sodium_mg": 18
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "pumpkin": {
    "display": "pumpkin",
-   "resolved": true,
-   "fdcId": 2434324,
-   "name": "PUMPKIN",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 0.83,
-    "fat_g": 0,
-    "carbs_g": 8.33,
-    "kcal": 33,
-    "sugar_g": 3.33,
-    "fiber_g": 2.5,
-    "calcium_mg": 25,
-    "iron_mg": 1.5,
-    "potassium_mg": 208,
-    "sodium_mg": 4
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "broad beans": {
+   "display": "broad beans",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "orange blossom water": {
+   "display": "orange blossom water",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "honey": {
    "display": "honey",
@@ -379,43 +369,50 @@
     "sugar_g": 82.1
    }
   },
+  "sesame seeds": {
+   "display": "sesame seeds",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
   "barley flour": {
-   "display": "Barley flour",
-   "resolved": true,
-   "fdcId": 2667706,
-   "name": "BARLEY FLOUR",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 10,
-    "fat_g": 1.67,
-    "carbs_g": 80,
-    "kcal": 367,
-    "sugar_g": 0,
-    "fiber_g": 10,
-    "calcium_mg": 27,
-    "iron_mg": 3.33,
-    "potassium_mg": 327,
-    "sodium_mg": 0
-   }
+   "display": "barley flour",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   },
   "freekeh": {
    "display": "freekeh",
-   "resolved": true,
-   "fdcId": 2476063,
-   "name": "FREEKEH ORGANIC AND FAIR, FREEKEH",
-   "dataType": "Branded",
-   "per100g": {
-    "protein_g": 12.5,
-    "fat_g": 4.5,
-    "carbs_g": 60,
-    "kcal": 352,
-    "sugar_g": 1.5,
-    "fiber_g": 11.2,
-    "calcium_mg": 50,
-    "iron_mg": 1.8,
-    "potassium_mg": 500,
-    "sodium_mg": 0
-   }
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "merguez sausage": {
+   "display": "merguez sausage",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
+  },
+  "salted butter": {
+   "display": "salted butter",
+   "resolved": false,
+   "fdcId": null,
+   "name": null,
+   "dataType": null,
+   "per100g": {},
+   "status": "unavailable"
   }
  }
 }
